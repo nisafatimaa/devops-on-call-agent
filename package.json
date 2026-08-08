@@ -1,0 +1,36 @@
+{
+  "name": "hazeljs-devops-on-call-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A HazelJS Skillgate demo showcasing governed DevOps on-call agent with approval workflows",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
+    "eval": "ts-node src/eval/run-devops-eval.ts"
+  },
+  "dependencies": {
+    "@hazeljs/agent": "^2.0.1",
+    "@hazeljs/ai": "^2.0.1",
+    "@hazeljs/cache": "^2.0.1",
+    "@hazeljs/config": "^2.0.1",
+    "@hazeljs/core": "^2.0.1",
+    "@hazeljs/eval": "^2.0.1",
+    "@hazeljs/guardrails": "^2.0.1",
+    "@hazeljs/inspector": "^2.0.1",
+    "@hazeljs/mcp": "^2.0.1",
+    "@hazeljs/observability": "^2.0.1",
+    "@hazeljs/prompts": "^2.0.1",
+    "@hazeljs/resilience": "^2.0.1",
+    "@hazeljs/skillgate": "^2.0.1",
+    "@hazeljs/swagger": "^2.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.39",
+    "ts-node": "^10.9.2",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.9.3"
+  },
+  "license": "Apache-2.0"
+}
